@@ -1,3 +1,5 @@
+https://crispap-t7eqgom-preview-4200.runable.site/
+
 # sandbox-app-template
 
 Monorepo: Bun workspaces + Turborepo.
